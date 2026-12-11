@@ -43,7 +43,7 @@
     <link name="${ee_prefix}leftfinger">
       <visual name="${ee_prefix}leftfinger_visual">
         <geometry>
-          <mesh filename="package://${description_pkg}/meshes/robot_ee/${ee_id}/visual/finger.dae" />
+          <mesh filename="package://${description_pkg}/meshes/robot_ee/${ee_id}/visual/finger.glb" />
         </geometry>
       </visual>
       <!-- screw mount -->
@@ -80,7 +80,7 @@
       <visual name="${ee_prefix}rightfinger_visual">
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://${description_pkg}/meshes/robot_ee/${ee_id}/visual/finger.dae" />
+          <mesh filename="package://${description_pkg}/meshes/robot_ee/${ee_id}/visual/finger.glb" />
         </geometry>
       </visual>
       <!-- screw mount -->
