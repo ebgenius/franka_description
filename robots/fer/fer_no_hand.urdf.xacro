@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The FER arm alone, its flange fer_link8 bare: fer.urdf.xacro with hand:=false.
+     Every argument of fer.urdf.xacro still applies; only hand's default differs. -->
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="fer">
+  <xacro:arg name="hand" default="false"/>
+  <xacro:include filename="$(find franka_description)/robots/fer/fer.urdf.xacro"/>
+</robot>

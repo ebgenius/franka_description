@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The FP3 arm alone, its flange fp3_link8 bare: fp3.urdf.xacro with hand:=false.
+     Every argument of fp3.urdf.xacro still applies; only hand's default differs. -->
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="fp3">
+  <xacro:arg name="hand" default="false"/>
+  <xacro:include filename="$(find franka_description)/robots/fp3/fp3.urdf.xacro"/>
+</robot>
