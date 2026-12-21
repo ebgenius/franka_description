@@ -2,6 +2,11 @@
 Changelog for package franka_description
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+
+* feat: ``robots/<robot>/<robot>_no_hand.urdf.xacro`` for fr3, fp3 and fer: the arm with its flange ``<prefix>link8`` bare, the same as passing ``hand:=false`` to ``<robot>.urdf.xacro``, whose every other argument still applies. For tools that load one file per robot and take no arguments. ``<robot>.urdf.xacro`` is unchanged and still mounts the franka hand by default.
+
 2.9.0 (2026-08-17)
 ------------------
 
